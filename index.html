@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Automaten-Handbuch</title>
+</head>
+<body style="font:18px/1.5 -apple-system,Arial,sans-serif;padding:24px">
+<p id="t">Handbuch wird geöffnet …</p>
+<script>
+var q = location.search.match(/[?&]a=(\d+)/) || location.hash.match(/a-(\d+)/);
+var ziel = "https://claude.ai/artifact/MVu64xP3bSd7y6V7bu8wm8" + (q ? "#a-" + q[1] : "");
+location.replace(ziel);
+setTimeout(function () {
+  document.getElementById("t").textContent = "Falls sich nichts tut, die Seite einmal neu laden.";
+}, 4000);
+</script>
+</body>
+</html>
